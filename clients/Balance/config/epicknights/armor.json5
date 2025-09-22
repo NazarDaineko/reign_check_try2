@@ -1,0 +1,286 @@
+{
+	"minicrown": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 77,
+		"helmetDefense": 2
+	},
+	"crown": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 77,
+		"helmetDefense": 2
+	},
+	"flowercrown": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 10,
+		"helmetDefense": 0
+	},
+	"knight": {
+		"enabled": true,
+		"toughness": 3.0,
+		"chestplateDurability": 500,
+		"chestplateDefense": 8,
+		"leggingsDurability": 500,
+		"leggingsDefense": 6,
+		"bootsDurability": 500,
+		"bootsDefense": 3
+	},
+	"armet": {
+		"enabled": false,
+		"toughness": 1.25,
+		"helmetDurability": 275,
+		"helmetDefense": 3
+	},
+	"stechhelm": {
+		"enabled": false,
+		"toughness": 2.0,
+		"helmetDurability": 385,
+		"helmetDefense": 4
+	},
+	"jousting": {
+		"enabled": false,
+		"toughness": 2.0,
+		"chestplateDurability": 500,
+		"chestplateDefense": 9,
+		"leggingsDurability": 440,
+		"leggingsDefense": 6,
+		"bootsDurability": 345,
+		"bootsDefense": 3
+	},
+	"sallet": {
+		"enabled": false,
+		"toughness": 1.25,
+		"helmetDurability": 275,
+		"helmetDefense": 3
+	},
+	"gothic": {
+		"enabled": false,
+		"toughness": 1.25,
+		"chestplateDurability": 335,
+		"chestplateDefense": 8,
+		"leggingsDurability": 315,
+		"leggingsDefense": 5,
+		"bootsDurability": 230,
+		"bootsDefense": 2
+	},
+	"maximilianHelmet": {
+		"enabled": true,
+		"toughness": 3.0,
+		"helmetDurability": 700,
+		"helmetDefense": 3
+	},
+	"maximilian": {
+		"enabled": true,
+		"toughness": 3.0,
+		"chestplateDurability": 700,
+		"chestplateDefense": 8,
+		"leggingsDurability": 700,
+		"leggingsDefense": 6,
+		"bootsDurability": 700,
+		"bootsDefense": 3
+	},
+	"chainmail": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 300,
+		"helmetDefense": 2,
+		"chestplateDurability": 300,
+		"chestplateDefense": 6,
+		"leggingsDurability": 300,
+		"leggingsDefense": 5,
+		"bootsDurability": 300,
+		"bootsDefense": 2
+	},
+	"kettlehat": {
+		"enabled": true,
+		"toughness": 1.0,
+		"helmetDurability": 300,
+		"helmetDefense": 3
+	},
+	"platemail": {
+		"enabled": true,
+		"toughness": 1.0,
+		"chestplateDurability": 300,
+		"chestplateDefense": 6,
+		"leggingsDurability": 300,
+		"leggingsDefense": 5,
+		"bootsDurability": 300,
+		"bootsDefense": 2
+	},
+	"barbute": {
+		"enabled": true,
+		"toughness": 1.0,
+		"helmetDurability": 300,
+		"helmetDefense": 2
+	},
+	"halfarmor": {
+		"enabled": true,
+		"toughness": 0.5,
+		"chestplateDurability": 315,
+		"chestplateDefense": 6
+	},
+	"crusader": {
+		"enabled": true,
+		"toughness": 2.0,
+		"helmetDurability": 500,
+		"helmetDefense": 3,
+		"chestplateDurability": 500,
+		"chestplateDefense": 8,
+		"leggingsDurability": 500,
+		"leggingsDefense": 6,
+		"bootsDurability": 500,
+		"bootsDefense": 3
+	},
+	"brigandine": {
+		"enabled": true,
+		"toughness": 1.0,
+		"chestplateDurability": 300,
+		"chestplateDefense": 6
+	},
+	"gambeson": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 200,
+		"helmetDefense": 1,
+		"chestplateDurability": 200,
+		"chestplateDefense": 3,
+		"leggingsDurability": 200,
+		"leggingsDefense": 2,
+		"bootsDurability": 200,
+		"bootsDefense": 1
+	},
+	"ceremonialArmet": {
+		"enabled": false,
+		"toughness": 1.25,
+		"helmetDurability": 275,
+		"helmetDefense": 3
+	},
+	"ceremonial": {
+		"enabled": true,
+		"toughness": 3.0,
+		"chestplateDurability": 500,
+		"chestplateDefense": 8,
+		"bootsDurability": 500,
+		"bootsDefense": 3
+	},
+	"shishak": {
+		"enabled": false,
+		"toughness": 0.30000001192092896,
+		"helmetDurability": 210,
+		"helmetDefense": 2
+	},
+	"norman": {
+		"enabled": false,
+		"toughness": 0.20000000298023224,
+		"helmetDurability": 190,
+		"helmetDefense": 2
+	},
+	"rustedBarbute": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 90,
+		"helmetDefense": 2
+	},
+	"rustedHalfarmor": {
+		"enabled": true,
+		"toughness": 0.0,
+		"chestplateDurability": 170,
+		"chestplateDefense": 6
+	},
+	"rustedChainmail": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 100,
+		"helmetDefense": 2,
+		"chestplateDurability": 125,
+		"chestplateDefense": 5,
+		"leggingsDurability": 115,
+		"leggingsDefense": 4,
+		"bootsDurability": 85,
+		"bootsDefense": 1
+	},
+	"rustedKettlehat": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 120,
+		"helmetDefense": 2
+	},
+	"rustedNorman": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 85,
+		"helmetDefense": 2
+	},
+	"rustedCrusader": {
+		"enabled": true,
+		"toughness": 0.0,
+		"helmetDurability": 110,
+		"helmetDefense": 3,
+		"chestplateDurability": 150,
+		"chestplateDefense": 6,
+		"bootsDurability": 75,
+		"bootsDefense": 1
+	},
+	"bascinet": {
+		"enabled": false,
+		"toughness": 1.25,
+		"helmetDurability": 250,
+		"helmetDefense": 3
+	},
+	"xivCenturyKnight": {
+		"enabled": false,
+		"toughness": 1.25,
+		"chestplateDurability": 320,
+		"chestplateDefense": 7,
+		"leggingsDurability": 300,
+		"leggingsDefense": 5,
+		"bootsDurability": 210,
+		"bootsDefense": 2
+	},
+	"wingedHussarChestplate": {
+		"enabled": false,
+		"toughness": 0.5,
+		"chestplateDurability": 360,
+		"chestplateDefense": 6
+	},
+	"cuirassier": {
+		"enabled": false,
+		"toughness": 0.5,
+		"helmetDurability": 500,
+		"helmetDefense": 2,
+		"chestplateDurability": 315,
+		"chestplateDefense": 6,
+		"leggingsDurability": 100,
+		"leggingsDefense": 1,
+		"bootsDurability": 150,
+		"bootsDefense": 1
+	},
+	"kastenbrust": {
+		"enabled": false,
+		"toughness": 1.25,
+		"chestplateDurability": 335,
+		"chestplateDefense": 8,
+		"leggingsDurability": 315,
+		"leggingsDefense": 5,
+		"bootsDurability": 230,
+		"bootsDefense": 2
+	},
+	"grandBascinet": {
+		"enabled": false,
+		"toughness": 1.25,
+		"helmetDurability": 275,
+		"helmetDefense": 3
+	},
+	"lamellar": {
+		"enabled": true,
+		"toughness": 2.0,
+		"helmetDurability": 400,
+		"helmetDefense": 3,
+		"chestplateDurability": 300,
+		"chestplateDefense": 6,
+		"bootsDurability": 300,
+		"bootsDefense": 2
+	}
+}

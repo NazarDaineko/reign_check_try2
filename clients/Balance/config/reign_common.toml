@@ -1,0 +1,13 @@
+
+[World]
+	disable_vanilla_villagers = true
+	disable_market_tax = false
+	disable_house_feeding = false
+	disable_daily_payouts = false
+	disable_capital_feeding = false
+	#Frequency of feeding Houses and capital, in hours. (Default: 1)
+	hourly_meal_period = 1.0
+	disable_license_lvl_loss = false
+	#Should players with adventure mode be informed that they can buy an entry ticket? (For ReignCraft)
+	enabled_adventure_player_welcome = false
+

@@ -1,0 +1,12 @@
+Logging started at 2025-09-22T10:59:31.689750700Z
+[authlib-injector] [gml-patch] [INFO] Version: snapshot.dirty
+[authlib-injector] [gml-patch] [INFO] Authentication server: https://api.reigncraft.ru/api/v1/integrations/authlib/minecraft
+[authlib-injector] [gml-patch] [INFO] Transformed [net.minecraft.client.main.Main] with [Main Arguments Transformer]
+[authlib-injector] [gml-patch] [INFO] Transformed [com.mojang.authlib.properties.Property] with [Yggdrasil Public Key Transformer]
+[authlib-injector] [gml-patch] [INFO] Httpd is running on port 63414
+[authlib-injector] [gml-patch] [INFO] Transformed [net.minecraft.client.player.AbstractClientPlayer] with [Constant URL Transformer]
+[authlib-injector] [gml-patch] [INFO] Transformed [net.minecraft.client.main.Main] with [Main Arguments Transformer]
+[authlib-injector] [gml-patch] [INFO] Transformed [com.mojang.authlib.HttpAuthenticationService] with [ConcatenateURL Workaround]
+[authlib-injector] [gml-patch] [INFO] Transformed [com.mojang.authlib.yggdrasil.YggdrasilEnvironment] with [Constant URL Transformer]
+[authlib-injector] [gml-patch] [INFO] Transformed [com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo] with [Yggdrasil Public Key Transformer]
+[authlib-injector] [gml-patch] [INFO] Transformed [net.minecraft.server.network.ServerLoginPacketListenerImpl] with [Username Character Check Transformer]

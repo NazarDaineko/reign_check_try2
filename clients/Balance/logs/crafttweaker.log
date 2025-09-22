@@ -1,0 +1,12 @@
+[15:59:59.548][INFO][CraftTweaker-EarlyInit]: CraftTweaker is running on a Minecraft 1.20.1 production client modded with platform Forge
+[15:59:59.571][INFO][CraftTweaker-EarlyInit]: Successfully injected RecipeFS file system
+[15:59:59.639][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin farmersdelight:crafttweaker_plugin
+[15:59:59.676][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:builtin
+[15:59:59.678][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:builtin_forge
+[16:00:00.808][INFO][CraftTweaker]: The following mods have explicit CraftTweaker support through the default plugin:
+[16:00:00.810][INFO][CraftTweaker]: - 'crafttweaker' at version '14.0.57'
+[16:00:00.810][INFO][CraftTweaker]: - 'farmersdelight' at version '1.20.1-1.2.8'
+[16:00:09.823][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'initialize'
+[16:00:10.517][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
+[16:00:10.577][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [crafttweaker, expansions]
+[16:00:10.823][INFO][CraftTweaker-ZenCode]: Execution for loader 'initialize' completed successfully

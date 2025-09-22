@@ -1,0 +1,11 @@
+[16:00:01] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[16:00:01] [INIT] Loaded plugins:
+[16:00:01] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[16:00:01] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[16:00:01] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[16:00:01] [INIT] - pie.ilikepiefoo.compat.jei.JEIKubeJSPlugin
+[16:00:01] [INIT] - com.squoshi.irons_spells_js.IronsSpellsJSPlugin
+[16:00:01] [INFO] example.js#5: Hello, World! (Loaded client scripts)
+[16:00:01] [INFO] Loaded script client_scripts:example.js in 0.001 s
+[16:00:01] [INFO] Loaded 1/1 KubeJS client scripts in 0.037 s with 0 errors and 0 warnings
+[16:00:07] [INFO] Client resource reload complete!

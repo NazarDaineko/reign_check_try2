@@ -1,0 +1,13 @@
+[15:59:59] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[15:59:59] [INIT] Loaded plugins:
+[15:59:59] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[15:59:59] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[15:59:59] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[15:59:59] [INIT] - pie.ilikepiefoo.compat.jei.JEIKubeJSPlugin
+[15:59:59] [INIT] - com.squoshi.irons_spells_js.IronsSpellsJSPlugin
+[16:00:01] [INFO] example.js#5: Hello, World! (Loaded startup scripts)
+[16:00:01] [INFO] Loaded script startup_scripts:example.js in 0.059 s
+[16:00:01] [INFO] Loaded script startup_scripts:hoarder_fix.js in 0.015 s
+[16:00:01] [INFO] Loaded script startup_scripts:slavic.js in 0.003 s
+[16:00:01] [INFO] Loaded script startup_scripts:steel_armor.js in 0.002 s
+[16:00:01] [INFO] Loaded 4/4 KubeJS startup scripts in 0.811 s with 0 errors and 0 warnings
